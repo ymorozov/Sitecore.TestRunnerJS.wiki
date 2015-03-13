@@ -11,6 +11,6 @@ On package installation TestRunnerJS copies in background necessary files into p
     
     TestRunnerJS files location: solution_path\packages\Sitecore.TestRunnerJS.0.6.3\tools  
     Installation location: solution_path\project_name  
-On package restore due to nuget package limitation TestRunnerJS will not copy necessary files. In order to do this one have to close Visual Studio, open solution again and open Package Manager Console. This will trigger TestRunnerJS package initialization and show output mentioned above.  
+On package restore due to nuget package limitation TestRunnerJS will not copy necessary files. In order to do this just close the Visual Studio, open solution again and open Package Manager Console. This will trigger TestRunnerJS package initialization and show output mentioned above.  
   
 Please take a look on sample application located here: https://github.com/ymorozov/Sitecore.TestRunnerJS/tree/master/samples It uses custom test folder location that is overridden in [custom configuration file](https://github.com/ymorozov/Sitecore.TestRunnerJS/blob/master/samples/SampleApp/App_Config/Include/SampleAppTests/Sitecore.TestRunnerJS.SampleApp.config) 
